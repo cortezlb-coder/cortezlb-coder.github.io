@@ -8,38 +8,40 @@
 </head>
 
 <body>
-  <main class="container">
-    <header>
-      <h1 class="site-title">Lexter’s site</h1>
-      <p class="site-subtitle">Updates and projects</p>
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h1 class="brand">Lexter’s site</h1>
+      <p class="tagline">Updates & Projects</p>
 
-      <a href="https://github.com/cortezlb-coder" target="_blank" rel="noopener">
-        View My GitHub Profile
-      </a>
-    </header>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="https://github.com/cortezlb-coder" target="_blank">GitHub</a>
+      </nav>
+    </aside>
 
-    <hr />
+    <!-- Main content -->
+    <main class="content">
+      <section id="about">
+        <h2>Hi, I’m Lexter</h2>
+        <p>
+          Welcome to my GitHub Pages site. I am a 3rd year ABIT student and this
+          page contains my projects from ICS 385.
+        </p>
+      </section>
 
-    <section>
-      <h1>Hi, I’m Lexter</h1>
-      <p>
-        Welcome to my GitHub Pages site. I am a 3rd year ABIT student and this page shall contain
-        my projects over the course of ICS 385
-      </p>
+      <section id="projects">
+        <h2>My Projects</h2>
 
-      <h2>My Projects</h2>
-
-      <div class="project">
-        <h3>ICS 385 – Spring 2026</h3>
-        <a href="https://github.com/cortezlb-coder/ics385spring2026" target="_blank" rel="noopener">
-          View on GitHub →
-        </a>
-      </div>
-    </section>
-
-    <p class="footer">
-      Hosted on GitHub Pages
-    </p>
-  </main>
+        <div class="project">
+          <h3>ICS 385 – Spring 2026</h3>
+          <a href="https://github.com/cortezlb-coder/ics385spring2026" target="_blank">
+            View on GitHub →
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
 </body>
 </html>
