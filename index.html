@@ -3,48 +3,113 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Lexter’s site</title>
+  <title>Lexter Cortez | GitHub Projects</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
-  <div class="layout">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+      <div class="brand">
+        <div class="brand-title">Lexter’s site</div>
+        <div class="brand-subtitle">Updates &amp; Projects</div>
+      </div>
 
-    <!-- Slim Sidebar -->
-    <aside class="sidebar">
-      <div class="brand">Lexter’s site</div>
-      <div class="tagline">Updates & Projects</div>
-
-      <nav>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="https://github.com/cortezlb-coder" target="_blank">GitHub</a>
+      <nav class="nav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
       </nav>
-    </aside>
 
-    <!-- Main Content -->
-    <main class="content">
-      <section id="about">
-        <h2>Hi, I’m Lexter</h2>
-        <p>
-          Welcome to my GitHub Pages site. I am a 3rd year ABIT student and this
-          page contains my projects from ICS 385.
-        </p>
-      </section>
+      <div class="sidebar-links">
+        <a class="pill" href="https://github.com/cortezlb-coder" target="_blank" rel="noopener">
+          GitHub Profile →
+        </a>
+      </div>
 
-      <section id="projects">
-        <h2>My Projects</h2>
+      <div class="sidebar-footer">
+        <span>© <span id="year"></span> Lexter</span>
+      </div>
+    </div>
+  </aside>
 
-        <div class="project">
+  <!-- Main -->
+  <main class="main" id="home">
+    <header class="hero">
+      <h1>My GitHub Projects</h1>
+      <p class="muted">
+        ABIT student portfolio — clean links to class work, labs, and builds.
+      </p>
+      <div class="hero-actions">
+        <a class="btn" href="#projects">See Projects</a>
+        <a class="btn btn-ghost" href="https://github.com/cortezlb-coder/ics385spring2026" target="_blank" rel="noopener">
+          ICS 385 Repo →
+        </a>
+      </div>
+    </header>
+
+    <section class="card" id="about">
+      <h2>About</h2>
+      <p>
+        Hi, I’m Lexter. I’m a 3rd year ABIT student. This site is a simple hub for my
+        coursework and projects (starting with ICS 385).
+      </p>
+    </section>
+
+    <section class="card" id="projects">
+      <h2>Projects</h2>
+
+      <div class="project">
+        <div class="project-top">
           <h3>ICS 385 – Spring 2026</h3>
-          <p>Course repository with labs, notes, and assignments.</p>
-          <a href="https://github.com/cortezlb-coder/ics385spring2026" target="_blank">
+          <span class="tag">Course Repo</span>
+        </div>
+        <p class="muted">
+          Labs, notes, and assignments for ICS 385.
+        </p>
+        <div class="project-actions">
+          <a class="link" href="https://github.com/cortezlb-coder/ics385spring2026" target="_blank" rel="noopener">
             View on GitHub →
           </a>
         </div>
-      </section>
-    </main>
+      </div>
 
-  </div>
+      <!-- Add more projects later by copying this block -->
+      <!--
+      <div class="project">
+        <div class="project-top">
+          <h3>Project Name</h3>
+          <span class="tag">Tag</span>
+        </div>
+        <p class="muted">Short description.</p>
+        <div class="project-actions">
+          <a class="link" href="https://github.com/..." target="_blank" rel="noopener">View on GitHub →</a>
+        </div>
+      </div>
+      -->
+    </section>
+
+    <section class="card" id="contact">
+      <h2>Contact</h2>
+      <p class="muted">Best link for now:</p>
+      <ul class="contact-list">
+        <li>
+          <a class="link" href="https://github.com/cortezlb-coder" target="_blank" rel="noopener">
+            GitHub: cortezlb-coder →
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="page-footer">
+      <p class="muted">Built with HTML + CSS. Hosted on GitHub Pages.</p>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
