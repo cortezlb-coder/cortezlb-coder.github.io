@@ -66,3 +66,37 @@ h3 { font-size: 1.05rem; margin-top: 18px; }
   color: var(--muted);
   font-size: 0.95rem;
 }
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  padding: 32px 20px;
+  border-right: 1px solid var(--border);
+  background: #f6f8fa;
+}
+
+.brand {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.tagline {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.sidebar nav a {
+  display: block;
+  margin: 10px 0;
+  color: var(--link);
+  font-weight: 500;
+}
+
+.content {
+  flex: 1;
+  padding: 48px 32px;
+  max-width: 760px;
+}
